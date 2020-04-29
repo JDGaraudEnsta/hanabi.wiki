@@ -1,5 +1,4 @@
-Welcome to the hanabi wiki!
-# FAQ
+# Frequently Asked Questions
 
 _Can I supress stdout (print) to speed up automated games a little ?_
 
